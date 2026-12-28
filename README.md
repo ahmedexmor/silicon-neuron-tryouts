@@ -115,11 +115,11 @@ All recorded measurements below were collected on **Apple M3 Mac Pro** (macOS, A
 | Workload / Config | Active Density | Float32 C++ | Quantized C++ (INT8/INT16) | PyTorch CPU (1T) |
 |---|---:|---:|---:|---:|
 | FashionMNIST (`784 -> 256 -> 10`) | 14.4% | 1.09 us | 0.84 us | 24.11 us |
-| FashionMNIST (`784 -> 256 -> 10`) | 44.0% | — | 3.66 us | — |
+| FashionMNIST (`784 -> 256 -> 10`) | 44.0% | N/A | 3.66 us | N/A |
 | CIFAR-10 (`1024 -> 512 -> 10`) | 66.1% | 10.04 us | 18.28 us | 30.02 us |
-| CIFAR-100 (`1024 -> 1024 -> 100`, pre-extracted spikes) | — | 21.49 us | 32.77 us | 42.18 us |
-| CIFAR-100 (`1024 -> 1024 -> 100`, with C++ Sobel retina) | — | 24.37 us | 42.30 us | 62.27 us |
-| Linux (x86_64 / aarch64) | — | not measured | not measured | not measured |
+| CIFAR-100 (`1024 -> 1024 -> 100`, pre-extracted spikes) | N/A | 21.49 us | 32.77 us | 42.18 us |
+| CIFAR-100 (`1024 -> 1024 -> 100`, with C++ Sobel retina) | N/A | 24.37 us | 42.30 us | 62.27 us |
+| Linux (x86_64 / aarch64) | N/A | not measured | not measured | not measured |
 
 ### Parity & Accuracy (10,000 validation images, Apple M3 Mac Pro)
 
@@ -136,7 +136,7 @@ With `disable_blas = true` on multi-threaded Float32, dynamic atomic scheduling 
 | Engine (8 Threads) | Throughput (img/sec) | Speedup vs 1T | Parallel Efficiency |
 |---|---:|---:|---:|
 | Quantized INT8/INT16 | 128,672.7 | 5.30x | 66.3% |
-| Float32 (local vector cores, BLAS disabled) | 77,202.6 | 2.31x | — |
+| Float32 (local vector cores, BLAS disabled) | 77,202.6 | 2.31x | N/A |
 | Linux (x86_64 / aarch64) | not measured | not measured | not measured |
 
 ## Citation
