@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "silicon-neuron: Native C++ SIMD Sparse Spiking Accumulator Library"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "El Badaoui"
+    given-names: "Ahmed"
+    orcid: "https://orcid.org/0009-0006-0365-4589"
+    affiliation: "LAVETE Lab, FST Settat, Université Hassan 1er"
+license: Apache-2.0
+repository-code: "https://github.com/ahmedexmor/silicon-neuron-tryouts"
+keywords:
+  - spiking neural networks
+  - simd
+  - arm neon
+  - avx2
+  - sparse inference
+  - quantized lif
+  - c++17

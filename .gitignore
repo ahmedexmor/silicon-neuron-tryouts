@@ -1,0 +1,10 @@
+*.dylib
+*.so
+*.o
+benchmark_native
+validate_native
+data/*
+!data/README.md
+__pycache__/
+.DS_Store
+.pytest_cache/
